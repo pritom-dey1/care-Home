@@ -8,7 +8,7 @@ const OurServices = () => {
   useEffect(() => {
     const fetchServices = async () => {
       try {
-        const res = await fetch('http://localhost:3000/api/services')
+        const res = await fetch('/api/services')
         const data = await res.json()
         setServices(data.slice(0, 6)) // first 6 services
       } catch (error) {
