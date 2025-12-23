@@ -27,7 +27,7 @@ const Navbar = () => {
           {/* Desktop Links */}
           <div className="hidden md:flex space-x-6">
             <Link href="/" className="nav-link">Home</Link>
-            <Link href="/services" className="nav-link">Services</Link>
+            <Link href="/Services" className="nav-link">Services</Link>
             <Link href="/booking" className="nav-link">Bookings</Link>
             <Link href="/my-booking" className="nav-link">My Bookings</Link>
           </div>
